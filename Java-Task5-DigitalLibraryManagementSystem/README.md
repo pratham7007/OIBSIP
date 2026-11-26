@@ -20,7 +20,7 @@ Java, Maven, SQLite (for database-backed assignments).
 
 ## How to run / setup
 
-Use JDK 25+ and Maven 3.8+. From this folder run `mvn clean package`, then `mvn exec:java`. Swing projects need a desktop session.
+Use JDK 21+ and Maven 3.8+. From this folder run `mvn clean package`, then `mvn exec:java`. Local HTTP server — no desktop session required.
 
 Primary deliverable: [`src/main/java/com/oasis/library/LibraryServer.java`](./src/main/java/com/oasis/library/LibraryServer.java).
 
