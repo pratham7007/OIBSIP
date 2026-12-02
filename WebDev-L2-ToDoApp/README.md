@@ -20,13 +20,12 @@ HTML5, CSS3, JavaScript.
 
 ## How to run / setup
 
-Open the standalone deliverable below directly in a browser. Tasks are stored in that browser's local storage.
+Open `todo.html` directly in a browser. Tasks are stored in that browser's local storage.
 
-Primary deliverable: [`outputs/PrathameshKaranjkar_Task5.html`](./outputs/PrathameshKaranjkar_Task5.html).
+Primary deliverable: [`todo.html`](./todo.html).
 
 ## Generated outputs
 
 - [outputs/todo-app.png](./outputs/todo-app.png)
 - [outputs/video_title_card.png](./outputs/video_title_card.png)
 - [outputs/submission_post_and_script.md](./outputs/submission_post_and_script.md)
-- [outputs/PrathameshKaranjkar_Task5.html](./outputs/PrathameshKaranjkar_Task5.html)
