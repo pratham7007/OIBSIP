@@ -39,3 +39,6 @@ Thumbs.db
 **/logs/
 
 .vscode/
+
+# Local submission assets (never pushed)
+_submission_assets/
